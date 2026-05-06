@@ -1,1 +1,1 @@
-# SKKUDING_Express.js_practice_Week9
+# SKKUDING_TypeScript_practice_Week10
