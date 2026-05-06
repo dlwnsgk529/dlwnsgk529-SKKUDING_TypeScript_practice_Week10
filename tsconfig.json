@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    /* Projects */
+    "incremental": true, /* 컴파일 정보 저장해서 다음 컴파일 더 빠르게 */
+   
+    /* Language and Environment */
+    "target": "es2016",  /* TypeScript 코드를 JS ES2016 문법 수준으로 변환 */
+
+    /* Modules */
+    "module": "commonjs",  /* 모듈 시스템을 CommonJS 방식으로 변환 */
+    "baseUrl": "./src",  /* import 경로의 기준 폴더를 ./src로 변환. 상대경로 없이 import 가능 */
+    "ignoreDeprecations": "6.0", /* TypeScript 6에서 deprecated된 옵션 경고 무시 (baseUrl) */
+    
+    /* Emit */
+    "declaration": true, /* 컴파일할 때 .d.ts 타입 선언 파일도 생성. 라이브러리 만들거나 다른 파일에서 타입 정도 제공할 떄 유용 */
+    "sourceMap": true,  /* .js.map 파일 생성. 디버깅할 때 JS 코드가 TS 코드 어느 부분인지 추적 */
+    "outDir": "./dist", /* 컴파일 결과물인 JS 파일들을 ./dist에 저장 */
+    "removeComments": true, /* JS 파일에서 주석 제거 */
+
+    /* Interop Constraints */
+    "allowSyntheticDefaultImports": true, /* default export가 없는 CommonJS 모듈도 default import 처럼 가져올 수 있게 허용 */
+    "esModuleInterop": true,  /* CommonJS 모듈과 ES Module을 같이 쓸 떄 import 호환성 좋게 해줌 */
+    "forceConsistentCasingInFileNames": true, /* import할 때 파일 이름의 대소문자를 맞추도록함 */
+
+    /* Type Checking */
+    "strict": true,  /* TypeScript의 엄격한 타입 검사 옵션들을 전체적으로 킴 */
+    "noImplicitAny": true,  /* 타입 자동으로 any되는 상황을 에러로 처리 */
+    "strictNullChecks": true,  /* null과 undefined를 다른 타입과 엄격하게 구분 */
+    "strictFunctionTypes": true, /* 함수 타입을 비교할 때 매개변수까지 엄격하게 검사 */
+    "strictBindCallApply": true, /* bind,call, apply를 사용할 때 인타 타입 엄격하게 검사 */
+    "strictPropertyInitialization": true, /* class의 속성이 생성자에게 초기화되지 않으면 에러 냄 */
+    "alwaysStrict": true, /* 컴파일된 JS 파일에 "use strict" 넣음. JS를 엄격모드로 실행 */
+    
+    /* Completeness */
+    "skipLibCheck": true /* 외부 라이브러리의 .d.ts파일 타입 검사 건너뜀 */
+  }
+}
